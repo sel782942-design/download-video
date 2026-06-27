@@ -1,0 +1,1 @@
+worker: python IG_downloader_bot.py
